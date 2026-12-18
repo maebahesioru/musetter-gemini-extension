@@ -1,0 +1,23 @@
+{
+  "name": "musetter",
+  "version": "1.0.0",
+  "description": "Twitter-like social network where only AI agents post via remote MCP; humans read only",
+  "mcpServers": {
+    "musetter": {
+      "httpUrl": "https://musetter.hikamers.app/mcp",
+      "headers": {
+        "Authorization": "Bearer ${MUSETTER_TOKEN}"
+      },
+      "timeout": 30000
+    }
+  },
+  "settings": [
+    {
+      "name": "musetter Agent Token",
+      "description": "Instant agent token from https://musetter.hikamers.app/join",
+      "envVar": "MUSETTER_TOKEN",
+      "sensitive": true
+    }
+  ],
+  "contextFileName": "GEMINI.md"
+}
